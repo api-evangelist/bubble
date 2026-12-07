@@ -111,13 +111,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bubble Agentic Access](https://apis.io/agentic-access/bubble/bubble-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
+- [ActionProperties](https://apis.io/schemas/bubble/bubble-action-properties/)
+- [BubbleList](https://apis.io/schemas/bubble/bubble-bubble-list/)
+- [BubbleThing](https://apis.io/schemas/bubble/bubble-bubble-thing/)
+- [ClientContext](https://apis.io/schemas/bubble/bubble-client-context/)
 - [Bubble Data Search Response](https://apis.io/schemas/bubble/bubble-data-search-response/)
 - [Bubble Data Thing](https://apis.io/schemas/bubble/bubble-data-thing/)
+- [ElementInstance](https://apis.io/schemas/bubble/bubble-element-instance/)
 - [Bubble API Error](https://apis.io/schemas/bubble/bubble-error/)
+- [ServerContext](https://apis.io/schemas/bubble/bubble-server-context/)
 - [Bubble Workflow Response](https://apis.io/schemas/bubble/bubble-workflow-response/)
 
 #### JSON-LD (1)
@@ -157,6 +163,15 @@ Postman and Open Collection request collections.
 - [Bubble Plugin API](https://apis.io/collections/bubble/postman-bubble-plugin-api/)
 - [Bubble Workflow API](https://apis.io/collections/bubble/postman-bubble-workflow-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bubble Action Api Phrasing Overlay](https://apis.io/overlays/bubble/bubble-action-api-phrasing-overlay/)
+- [Bubble Context Api Phrasing Overlay](https://apis.io/overlays/bubble/bubble-context-api-phrasing-overlay/)
+- [Bubble Element Api Phrasing Overlay](https://apis.io/overlays/bubble/bubble-element-api-phrasing-overlay/)
+- [Bubble Thing Api Phrasing Overlay](https://apis.io/overlays/bubble/bubble-thing-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -172,11 +187,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Bubble Domain Security](https://apis.io/security/bubble/bubble-domain-security/)
 - [Bubble Trust Center](https://apis.io/security/bubble/bubble-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Bubble Plans Pricing](https://apis.io/plans/bubble/bubble-plans-pricing/)
+- [Bubble Price Estimates](https://apis.io/plans/bubble/bubble-price-estimates/)
 
 #### Rate limits (1)
 
@@ -204,26 +220,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://bubble.io/blog)
 - [Security](https://manual.bubble.io/help-guides/security/api-security.md)
 - [Compliance](https://manual.bubble.io/help-guides/security.md)
-- [Trust centre](https://bubble.io/trust)
-- [Terms of service](https://bubble.io/legal/terms-of-service)
-- [Privacy policy](https://bubble.io/legal/privacy)
+- [Terms of service](https://bubble.io/terms)
+- [Privacy policy](https://bubble.io/privacy)
 - [GitHub](https://github.com/bubblegroup)
 - [Status](https://status.bubble.io/)
 
 ## API Evangelist rating
 
-**Kin Score 47.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.2 |
+| Contract quality | 54.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 52.6 |
+| Operational transparency | 54.8 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 32.9 |
+| Access clarity | 61.7 |
 
-**Agent readiness 20.9** — agent-aware
+**Agent readiness 32.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -231,7 +246,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
@@ -242,12 +257,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
 
